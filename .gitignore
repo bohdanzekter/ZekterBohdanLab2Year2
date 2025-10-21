@@ -1,0 +1,18 @@
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sdf
+*.ipch
+*.opensdf
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.exe
+*.dll
+*.pdb
